@@ -2,6 +2,8 @@
 
 Claude skills, one folder per skill under `skills/`, each with a `SKILL.md`.
 
+Third-party skills and their licenses are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+
 Install into Claude Code (all skills):
 
 ```bash
